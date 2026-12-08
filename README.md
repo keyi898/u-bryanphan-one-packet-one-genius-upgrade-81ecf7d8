@@ -1,6 +1,10 @@
 # One Packet, One Genius Upgrade
 
-Entry for the make.fun bounty `u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8`.
+[![make.fun · u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8.svg)](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
+[![rank](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8/keyi898/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8/rank.svg)](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
+[![reward](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8/keyi898/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8/reward.svg)](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
+
+Entry for the [make.fun bounty "One Packet, One Genius Upgrade"](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8).
 
 `main.ts` (Node 22) writes one vivid sentence to `$MAKEFUN_OUTPUT_DIR/entry.txt`
 (or `/output/entry.txt` by default): a single real-world upgrade that turns a
